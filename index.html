@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover and order locally handwoven bariw products from Parangabuhian Weaving and Processing Center, Libertad, Antique.">
+  <title>Parangabuhian | Weaving Heritage of Libertad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Handwoven with heritage · Proudly made in Libertad, Antique</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Parangabuhian home">
+      <span class="brand-mark">P</span>
+      <span><strong>PARANGABUHIAN</strong><small>WEAVING & PROCESSING CENTER</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#heritage">Our Heritage</a>
+      <a href="#track">Track Order</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="openCart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">THE ART OF PAG-RARA</span>
+        <h1>Tradition woven<br><em>into every thread.</em></h1>
+        <p>Discover beautiful handwoven creations made with care by the skilled weavers of Brgy. Union, Libertad, Antique.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#products">Explore Products <span>↗</span></a><a class="text-link" href="#heritage">Discover our story</a></div>
+        <div class="hero-note"><span class="note-line"></span><span>Locally made. Culturally rooted. Made to last.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Traditional woven mat pattern illustration">
+        <div class="woven-panel"><div class="woven-sun"></div><div class="woven-label">LIBERTAD<br><b>ANTIQUE</b></div></div>
+        <div class="floating-tag">HANDWOVEN<br><strong>WITH HEART</strong></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>100%</b><span>Handwoven craft</span></div><div><b>BARIW</b><span>Local weaving material</span></div><div><b>LIBERTAD</b><span>Antique, Philippines</span></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><span class="eyebrow">SHOP LOCAL CRAFT</span><h2>Made by hand,<br><em>made for you.</em></h2></div><p>Browse our woven collection. Choose your preferred size, material, and design to create an order that feels uniquely yours.</p></div>
+      <div class="shop-tools"><div class="filters" id="filters">
+        <button class="filter active" data-category="All">All Products</button><button class="filter" data-category="Banig">Banig & Mats</button><button class="filter" data-category="Placemats">Placemats</button><button class="filter" data-category="Bags">Bags</button><button class="filter" data-category="Runners">Runners</button><button class="filter" data-category="Souvenirs">Souvenirs</button>
+      </div><input id="productSearch" class="search-input" type="search" placeholder="Search products..." aria-label="Search products"></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="heritage" id="heritage">
+      <div class="heritage-art"><div class="heritage-pattern"></div><span>ANG PAMANA<br><b>ITINABO SA KAMOT</b></span></div>
+      <div class="heritage-copy"><span class="eyebrow">OUR ROOTS · LIBERTAD, ANTIQUE</span><h2>A heritage that<br><em>lives through weaving.</em></h2>
+        <p>Libertad is known for <strong>pagrara</strong> or banig weaving, using bariw leaves transformed into useful and beautiful handmade pieces. Every weave carries patience, creativity, and the stories of local artisans.</p>
+        <p>The community celebrates this tradition during the annual Banigan Festival every March. Parangabuhian Weaving and Processing Center is proud to be part of the continuing story of Northwestern Panay weaving heritage.</p>
+        <a class="text-link" href="#contact">Connect with our center ↗</a>
+      </div>
+    </section>
+
+    <section class="how-section">
+      <div class="center-heading"><span class="eyebrow">A SIMPLE WAY TO ORDER</span><h2>From our hands<br><em>to your home.</em></h2></div>
+      <div class="steps">
+        <article><span>01</span><h3>Choose a product</h3><p>Explore our handmade collection and select a piece you love.</p></article>
+        <article><span>02</span><h3>Make it yours</h3><p>Customize the size, material, color, and pattern to your liking.</p></article>
+        <article><span>03</span><h3>Place your order</h3><p>Submit your order for pickup or delivery and receive a tracking number.</p></article>
+        <article><span>04</span><h3>Follow its journey</h3><p>See your order move through weaving, quality check, and completion.</p></article>
+      </div>
+    </section>
+
+    <section class="track-section" id="track">
+      <div><span class="eyebrow">ORDER UPDATES</span><h2>Your order,<br><em>step by step.</em></h2><p>Enter the tracking number given after checkout to view the latest order status.</p></div>
+      <form id="trackForm" class="track-form"><label for="trackingInput">Tracking number</label><div class="track-row"><input id="trackingInput" placeholder="e.g. PRG-123456" required><button class="btn btn-primary">Track order</button></div><div id="trackingResult" class="tracking-result" aria-live="polite"></div></form>
+    </section>
+
+    <section class="admin-section" id="admin">
+      <div class="admin-intro"><span class="eyebrow">CENTER MANAGEMENT</span><h2>Admin<br><em>workspace.</em></h2><p>A simple local demo dashboard for managing orders, materials, products, and weaving assignments.</p><button class="btn btn-outline" id="adminLoginBtn">Open admin dashboard</button><small>Demo access · PIN: 2468</small></div>
+      <div class="admin-preview"><div class="preview-top"><span>PARANGABUHIAN / ADMIN</span><span class="live-dot">● DEMO</span></div><div class="preview-stats"><div><small>Orders</small><b id="previewOrders">0</b></div><div><small>Products</small><b>6</b></div><div><small>Materials</small><b>3</b></div></div><div class="preview-chart"><span style="height:35%"></span><span style="height:55%"></span><span style="height:42%"></span><span style="height:75%"></span><span style="height:60%"></span><span style="height:90%"></span><span style="height:68%"></span></div><p>ORDER & INVENTORY OVERVIEW</p></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main"><div class="brand footer-brand"><span class="brand-mark">P</span><span><strong>PARANGABUHIAN</strong><small>WEAVING & PROCESSING CENTER</small></span></div><p>Keeping the art of Libertad weaving alive, one creation at a time.</p><div class="footer-contact"><b>Visit our center</b><span>Brgy. Union, Libertad, Antique, Philippines</span><span>For orders and inquiries, contact the center directly.</span></div></div>
+    <div class="footer-bottom"><span>© 2026 Parangabuhian Weaving and Processing Center</span><span>Handwoven heritage of Libertad, Antique</span></div>
+  </footer>
+
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR SELECTION</span><h2>Shopping cart</h2></div><button class="icon-btn" id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>Estimated total</span><strong id="cartTotal">₱0.00</strong></div><button class="btn btn-primary full" id="checkoutBtn">Proceed to checkout</button><small>Final price may be confirmed by the center for custom orders.</small></div>
+  </aside>
+
+  <div class="modal-backdrop" id="productModal"><div class="modal"><button class="modal-close" data-close="productModal">×</button><div id="productModalContent"></div></div></div>
+  <div class="modal-backdrop" id="checkoutModal"><div class="modal"><button class="modal-close" data-close="checkoutModal">×</button><span class="eyebrow">ALMOST YOURS</span><h2>Checkout details</h2><form id="checkoutForm" class="checkout-form">
+    <label>Full name<input name="name" required placeholder="Your name"></label><label>Contact number<input name="phone" required placeholder="09XX XXX XXXX"></label><label>Delivery address<textarea name="address" rows="2" placeholder="Complete address (for delivery)"></textarea></label>
+    <div class="form-two"><label>Order type<select name="orderType"><option>Pickup</option><option>Delivery</option><option>Bulk Order</option></select></label><label>Payment method<select name="payment"><option>Cash on Pickup</option><option>Cash on Delivery</option><option>GCash (simulated)</option></select></label></div>
+    <label>Notes for the weavers<textarea name="notes" rows="2" placeholder="Special requests or preferred schedule"></textarea></label>
+    <div class="checkout-total"><span>Estimated total</span><b id="checkoutTotal">₱0.00</b></div><p class="demo-notice">Demo checkout only. No real payment is collected and no order is sent to the center in this prototype.</p><button class="btn btn-primary full">Place demo order</button>
+  </form></div></div>
+  <div class="modal-backdrop" id="successModal"><div class="modal success-modal"><div class="success-icon">✓</div><span class="eyebrow">ORDER CREATED</span><h2>Salamat!</h2><p>Your demo order has been saved in this browser.</p><div class="tracking-ticket"><small>YOUR TRACKING NUMBER</small><strong id="newTracking"></strong><button class="text-link" id="copyTracking">Copy tracking number</button></div><p class="demo-notice">Keep this number to test the order tracking feature. This prototype does not notify the actual weaving center.</p><button class="btn btn-primary full" data-close="successModal">Continue shopping</button></div></div>
+
+  <div class="modal-backdrop" id="adminModal"><div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button><div class="admin-header"><div><span class="eyebrow">PARANGABUHIAN / MANAGEMENT</span><h2>Admin dashboard</h2></div><button class="btn btn-outline btn-small" id="exportOrders">Export orders CSV</button></div><div class="admin-tabs"><button class="admin-tab active" data-tab="orders">Orders</button><button class="admin-tab" data-tab="inventory">Inventory</button><button class="admin-tab" data-tab="weavers">Weavers</button><button class="admin-tab" data-tab="reports">Reports</button></div><div id="adminContent"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
