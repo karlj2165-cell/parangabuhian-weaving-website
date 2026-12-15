@@ -19,7 +19,7 @@
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
     <nav id="mainNav">
-      <a href="#home">Home</a><a href="#products">Products</a><a href="#heritage">Our Heritage</a>
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#training">Training</a><a href="#heritage">Our Heritage</a>
       <a href="#track">Track Order</a><a href="#contact">Contact</a>
     </nav>
     <button class="cart-button" id="openCart">Cart <span id="cartCount">0</span></button>
@@ -52,6 +52,100 @@
       <div class="product-grid" id="productGrid"></div>
     </section>
 
+    <section class="section training-section" id="training">
+      <div class="section-heading">
+        <div><span class="eyebrow">SKILLS & LIVELIHOOD</span><h2>Learn the craft,<br><em>weave your future.</em></h2></div>
+        <p>Join our hands-on weaving training programs in Libertad, Antique. Open to beginners, experienced artisans, and returning weavers.</p>
+      </div>
+      <div class="training-layout">
+        <div class="training-courses">
+          <div class="course-card">
+            <span class="category">COURSE 01 · FOUNDATION</span>
+            <h3>Pagrara / Banig Weaving (Basic)</h3>
+            <p>Master traditional stripping, over-under plaiting, and classic mat construction using local bariw leaves.</p>
+          </div>
+          <div class="course-card">
+            <span class="category">COURSE 02 · PREPARATION</span>
+            <h3>Bariw Processing (Pagsasa, Paghapnig, Pagbulad, etc.)</h3>
+            <p>Learn proper harvesting, thorn removal, flattening, sun-drying, and strip preparation for durable weaves.</p>
+          </div>
+          <div class="course-card">
+            <span class="category">COURSE 03 · COLORATION</span>
+            <h3>Natural Dyeing</h3>
+            <p>Extract rich, earthy, and vibrant tones from indigenous plants and natural barks safely and sustainably.</p>
+          </div>
+          <div class="course-card">
+            <span class="category">COURSE 04 · MASTERY</span>
+            <h3>Advanced Pattern Weaving</h3>
+            <p>Create intricate geometric, checkered, and heritage motifs for high-value decorative and bespoke pieces.</p>
+          </div>
+          <div class="course-card">
+            <span class="category">COURSE 05 · CRAFTSMANSHIP</span>
+            <h3>Product Finishing (Bags, Placemats, Runners)</h3>
+            <p>Turn woven sheets into market-ready bags, placemats, and table runners with neat edging and linings.</p>
+          </div>
+          <div class="training-status-box">
+            <span class="eyebrow">APPLICATION TRACKER</span>
+            <h3>Check your trainee status</h3>
+            <p>Already registered? Enter your Reference ID or Full Name to view your approval status and download your certificate once completed.</p>
+            <form id="traineeCheckForm" class="track-form">
+              <div class="track-row">
+                <input id="traineeLookupInput" placeholder="e.g. TRN-123456 or Full Name" required>
+                <button class="btn btn-primary" type="submit">Check status</button>
+              </div>
+              <div id="traineeLookupResult" class="tracking-result" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <div class="training-form-wrap">
+          <span class="eyebrow">TRAINEE REGISTRATION</span>
+          <h3>Enroll in a batch</h3>
+          <form id="traineeForm" class="checkout-form">
+            <label>Full name<input name="name" required placeholder="Juan Dela Cruz"></label>
+            <div class="form-two">
+              <label>Age<input name="age" type="number" min="15" max="90" required placeholder="24"></label>
+              <label>Contact (SMS / Email)<input name="contact" required placeholder="09XX XXX XXXX / email"></label>
+            </div>
+            <div class="form-two">
+              <label>Barangay<input name="barangay" required placeholder="e.g. Brgy. Union"></label>
+              <label>Experience level
+                <select name="experience" required>
+                  <option value="Beginner">Beginner</option>
+                  <option value="With Experience">With Experience</option>
+                  <option value="Former Weaver">Former Weaver</option>
+                </select>
+              </label>
+            </div>
+            <label>Complete Address<input name="address" required placeholder="Street / Sitio, Municipality, Province"></label>
+            <label>Select Training Course
+              <select name="course" required>
+                <option value="Pagrara / Banig Weaving (Basic)">Pagrara / Banig Weaving (Basic)</option>
+                <option value="Bariw Processing (Pagsasa, Paghapnig, Pagbulad, etc.)">Bariw Processing (Pagsasa, Paghapnig, Pagbulad, etc.)</option>
+                <option value="Natural Dyeing">Natural Dyeing</option>
+                <option value="Advanced Pattern Weaving">Advanced Pattern Weaving</option>
+                <option value="Product Finishing (Bags, Placemats, Runners)">Product Finishing (Bags, Placemats, Runners)</option>
+              </select>
+            </label>
+            <label>Select Batch / Schedule
+              <select name="batch" required>
+                <option value="Batch 1 — Jan 11–22, 2027 (Mon–Fri, 8:00 AM–12:00 PM)">Batch 1 — Jan 11–22, 2027 (Mon–Fri, 8:00 AM–12:00 PM)</option>
+                <option value="Batch 2 — Feb 8–19, 2027 (Mon–Fri, 1:00 PM–5:00 PM)">Batch 2 — Feb 8–19, 2027 (Mon–Fri, 1:00 PM–5:00 PM)</option>
+                <option value="Batch 3 — Mar 8–19, 2027 (Mon–Fri, 8:00 AM–12:00 PM)">Batch 3 — Mar 8–19, 2027 (Mon–Fri, 8:00 AM–12:00 PM)</option>
+                <option value="Batch 4 — Apr 12–23, 2027 (Sat–Sun Weekend Intensive)">Batch 4 — Apr 12–23, 2027 (Sat–Sun Weekend Intensive)</option>
+              </select>
+            </label>
+            <div class="form-two">
+              <label>Upload Valid ID<input type="file" id="traineeValidId" accept="image/*,.pdf" required></label>
+              <label>Upload 1x1 / 2x2 Photo<input type="file" id="traineePhoto" accept="image/*" required></label>
+            </div>
+            <p class="demo-notice">Demo registration saves locally in this browser. Uploaded file names and previews are attached to your application.</p>
+            <button class="btn btn-primary full" type="submit">Submit Trainee Registration</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <section class="heritage" id="heritage">
       <div class="heritage-art"><div class="heritage-pattern"></div><span>ANG PAMANA<br><b>ITINABO SA KAMOT</b></span></div>
       <div class="heritage-copy"><span class="eyebrow">OUR ROOTS · LIBERTAD, ANTIQUE</span><h2>A heritage that<br><em>lives through weaving.</em></h2>
@@ -77,13 +171,13 @@
     </section>
 
     <section class="admin-section" id="admin">
-      <div class="admin-intro"><span class="eyebrow">CENTER MANAGEMENT</span><h2>Admin<br><em>workspace.</em></h2><p>A simple local demo dashboard for managing orders, materials, products, and weaving assignments.</p><button class="btn btn-outline" id="adminLoginBtn">Open admin dashboard</button><small>Demo access · PIN: 2468</small></div>
-      <div class="admin-preview"><div class="preview-top"><span>PARANGABUHIAN / ADMIN</span><span class="live-dot">● DEMO</span></div><div class="preview-stats"><div><small>Orders</small><b id="previewOrders">0</b></div><div><small>Products</small><b>6</b></div><div><small>Materials</small><b>3</b></div></div><div class="preview-chart"><span style="height:35%"></span><span style="height:55%"></span><span style="height:42%"></span><span style="height:75%"></span><span style="height:60%"></span><span style="height:90%"></span><span style="height:68%"></span></div><p>ORDER & INVENTORY OVERVIEW</p></div>
+      <div class="admin-intro"><span class="eyebrow">CENTER MANAGEMENT</span><h2>Admin<br><em>workspace.</em></h2><p>Manage orders, materials, products, weaving assignments, trainee applications, certificates, and training reports.</p><button class="btn btn-outline" id="adminLoginBtn">Open admin dashboard</button><small>Demo access · PIN: 2468 · Change this before public use</small></div>
+      <div class="admin-preview"><div class="preview-top"><span>PARANGABUHIAN / ADMIN</span><span class="live-dot">● DEMO</span></div><div class="preview-stats"><div><small>Orders</small><b id="previewOrders">0</b></div><div><small>Products</small><b>6</b></div><div><small>Trainees</small><b id="previewTrainees">0</b></div></div><div class="preview-chart"><span style="height:35%"></span><span style="height:55%"></span><span style="height:42%"></span><span style="height:75%"></span><span style="height:60%"></span><span style="height:90%"></span><span style="height:68%"></span></div><p>ORDER, INVENTORY & TRAINING OVERVIEW</p></div>
     </section>
   </main>
 
   <footer id="contact">
-    <div class="footer-main"><div class="brand footer-brand"><span class="brand-mark">P</span><span><strong>PARANGABUHIAN</strong><small>WEAVING & PROCESSING CENTER</small></span></div><p>Keeping the art of Libertad weaving alive, one creation at a time.</p><div class="footer-contact"><b>Visit our center</b><span>Brgy. Union, Libertad, Antique, Philippines</span><span>For orders and inquiries, contact the center directly.</span></div></div>
+    <div class="footer-main"><div class="brand footer-brand"><span class="brand-mark">P</span><span><strong>PARANGABUHIAN</strong><small>WEAVING & PROCESSING CENTER</small></span></div><p>Keeping the art of Libertad weaving alive, one creation at a time.</p><div class="footer-contact"><b>Visit our center</b><span>Brgy. Union, Libertad, Antique, Philippines</span><span>For orders, training, and inquiries, contact the center directly.</span></div></div>
     <div class="footer-bottom"><span>© 2026 Parangabuhian Weaving and Processing Center</span><span>Handwoven heritage of Libertad, Antique</span></div>
   </footer>
 
@@ -102,7 +196,11 @@
   </form></div></div>
   <div class="modal-backdrop" id="successModal"><div class="modal success-modal"><div class="success-icon">✓</div><span class="eyebrow">ORDER CREATED</span><h2>Salamat!</h2><p>Your demo order has been saved in this browser.</p><div class="tracking-ticket"><small>YOUR TRACKING NUMBER</small><strong id="newTracking"></strong><button class="text-link" id="copyTracking">Copy tracking number</button></div><p class="demo-notice">Keep this number to test the order tracking feature. This prototype does not notify the actual weaving center.</p><button class="btn btn-primary full" data-close="successModal">Continue shopping</button></div></div>
 
-  <div class="modal-backdrop" id="adminModal"><div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button><div class="admin-header"><div><span class="eyebrow">PARANGABUHIAN / MANAGEMENT</span><h2>Admin dashboard</h2></div><button class="btn btn-outline btn-small" id="exportOrders">Export orders CSV</button></div><div class="admin-tabs"><button class="admin-tab active" data-tab="orders">Orders</button><button class="admin-tab" data-tab="inventory">Inventory</button><button class="admin-tab" data-tab="weavers">Weavers</button><button class="admin-tab" data-tab="reports">Reports</button></div><div id="adminContent"></div></div></div>
+  <div class="modal-backdrop" id="traineeSuccessModal"><div class="modal success-modal"><div class="success-icon">✓</div><span class="eyebrow">REGISTRATION RECEIVED</span><h2>Salamat!</h2><p>Your weaving training application has been submitted with status <strong>Pending</strong>.</p><div class="tracking-ticket"><small>TRAINEE REFERENCE NUMBER</small><strong id="newTraineeRef"></strong><button class="text-link" id="copyTraineeRef">Copy reference number</button></div><p class="demo-notice">Once approved by the center admin, you will receive an SMS/Email notification and can check your status anytime.</p><button class="btn btn-primary full" data-close="traineeSuccessModal">Done</button></div></div>
+
+  <div class="modal-backdrop" id="certificateModal"><div class="modal certificate-modal"><button class="modal-close" data-close="certificateModal">×</button><div id="certificateContent"></div><div class="cert-actions"><button class="btn btn-primary" id="printCertificateBtn">Print / Save Certificate</button><button class="btn btn-outline" data-close="certificateModal">Close</button></div></div></div>
+
+  <div class="modal-backdrop" id="adminModal"><div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button><div class="admin-header"><div><span class="eyebrow">PARANGABUHIAN / MANAGEMENT</span><h2>Admin dashboard</h2></div><div class="admin-export-actions"><button class="btn btn-outline btn-small" id="exportOrders">Export orders CSV</button><button class="btn btn-outline btn-small" id="exportTraining">Export training CSV</button></div></div><div class="admin-tabs"><button class="admin-tab active" data-tab="orders">Orders</button><button class="admin-tab" data-tab="inventory">Inventory</button><button class="admin-tab" data-tab="weavers">Weavers</button><button class="admin-tab" data-tab="reports">Reports</button><button class="admin-tab" data-tab="trainees">Training & Trainees</button><button class="admin-tab" data-tab="trainingReports">Training Reports</button></div><div id="adminContent"></div></div></div>
   <div class="toast" id="toast" role="status"></div>
   <script src="app.js"></script>
 </body>
